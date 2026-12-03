@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rubén Álvarez · Programador backend</title>
+<meta name="description" content="Rubén Álvarez, Técnico Superior en Desarrollo de Aplicaciones Multiplataforma. Programador backend con Java, Spring y PostgreSQL. Busco mi primer empleo como programador.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #f6f7f5;
+  --ink: #16202a;
+  --muted: #55616d;
+  --line: #d9ddd9;
+  --accent: #0b6e5a;
+  --accent-ink: #ffffff;
+  box-sizing: border-box;
+}
+*, *::before, *::after { box-sizing: inherit; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Schibsted Grotesk", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+a { color: var(--accent); text-underline-offset: 3px; }
+a:hover { color: var(--ink); }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.layout {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem 4rem;
+  display: grid;
+  gap: 3rem;
+}
+@media (min-width: 900px) {
+  .layout { grid-template-columns: 320px 1fr; gap: 5rem; padding-top: 5rem; }
+  aside { position: sticky; top: 4rem; align-self: start; }
+}
+h1 {
+  margin: 0;
+  font-size: clamp(2.6rem, 6vw, 3.6rem);
+  line-height: 1.02;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+.role { margin: 0.75rem 0 0; font-size: 1.2rem; font-weight: 700; color: var(--accent); }
+.status {
+  margin: 1.5rem 0 0;
+  padding-left: 1rem;
+  border-left: 4px solid var(--accent);
+  font-weight: 500;
+}
+.contact { list-style: none; margin: 2rem 0 0; padding: 0; display: grid; gap: 0.6rem; }
+.contact a {
+  display: block;
+  padding: 0.65rem 1rem;
+  border: 1px solid var(--ink);
+  border-radius: 4px;
+  color: var(--ink);
+  text-decoration: none;
+  font-weight: 500;
+}
+.contact a:hover { background: var(--ink); color: var(--bg); }
+.contact li:first-child a { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.contact li:first-child a:hover { background: var(--ink); border-color: var(--ink); }
+.facts { margin: 1.75rem 0 0; padding: 0; list-style: none; color: var(--muted); font-size: 0.95rem; }
+section { padding: 0 0 3rem; margin: 0 0 3rem; border-bottom: 1px solid var(--line); }
+section:last-child { border-bottom: 0; margin-bottom: 0; padding-bottom: 0; }
+h2 { margin: 0 0 1.5rem; font-size: 1.6rem; line-height: 1.2; font-weight: 800; letter-spacing: -0.02em; }
+h3 { margin: 0; font-size: 1.3rem; line-height: 1.25; font-weight: 700; }
+p { margin: 0 0 1rem; max-width: 62ch; }
+.project { display: grid; gap: 1.25rem; padding: 1.75rem 0; border-top: 1px solid var(--line); }
+.project:first-of-type { border-top: 0; padding-top: 0; }
+.stack { margin: 0; font-size: 0.95rem; color: var(--accent); font-weight: 500; }
+.project ul { margin: 0 0 1rem; padding-left: 1.2rem; max-width: 62ch; }
+.project li { margin-bottom: 0.3rem; }
+.links { display: flex; gap: 1.25rem; flex-wrap: wrap; font-weight: 500; }
+.media { margin: 0; }
+.media img { display: block; width: 100%; max-width: 480px; height: auto; border: 1px solid var(--line); border-radius: 4px; }
+.skills { display: grid; gap: 1rem 2rem; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); margin: 0; }
+.skills dt { font-weight: 700; }
+.skills dd { margin: 0.15rem 0 0; color: var(--muted); }
+.timeline { display: grid; gap: 1.5rem; }
+.timeline h3 { font-size: 1.1rem; }
+.timeline .when { margin: 0.1rem 0 0.4rem; color: var(--muted); font-size: 0.95rem; }
+.timeline p { margin: 0; }
+footer { margin-top: 3rem; color: var(--muted); font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<div class="layout">
+  <aside>
+    <h1>Rubén Álvarez</h1>
+    <p class="role">Programador backend</p>
+    <p class="status">Busco mi primer empleo como programador. Disponibilidad total.</p>
+    <ul class="contact">
+      <li><a href="mailto:rubenalvanev@gmail.com">Gmail</a></li>
+      <li><a href="https://www.linkedin.com/in/rub%C3%A9n%C3%A1lvarez/" target="_blank" rel="noopener">LinkedIn</a></li>
+      <li><a href="https://github.com/rubenalvanev" target="_blank" rel="noopener">GitHub</a></li>
+    </ul>
+    <ul class="facts">
+      <li>Móstoles, Madrid</li>
+      <li>Carnet B y vehículo propio</li>
+    </ul>
+  </aside>
+
+  <main>
+    <section id="sobre-mi">
+      <h2>Sobre mí</h2>
+      <p>Soy Técnico Superior en Desarrollo de Aplicaciones Multiplataforma por el IES El Cañaveral. Me interesa sobre todo el backend: modelar datos, diseñar APIs y que la seguridad esté bien resuelta desde el principio.</p>
+      <p>Mi trabajo de fin de grado es una aplicación web de gestión empresarial hecha con Java y Spring Boot. Busco un equipo donde aportar lo aprendido y seguir creciendo, en especial con el ecosistema Spring.</p>
+    </section>
+
+    <section id="proyectos">
+      <h2>Proyectos</h2>
+
+      <article class="project">
+        <div>
+          <h3>Localytics ERP</h3>
+          <p class="stack">Java 21 · Spring Boot · PostgreSQL (Supabase) · JavaScript</p>
+        </div>
+        <div>
+          <p>Aplicación web modular de gestión empresarial. Es mi trabajo de fin de grado.</p>
+          <ul>
+            <li>API REST con Spring Boot y autenticación con JWT.</li>
+            <li>Seguridad a nivel de base de datos con RLS en PostgreSQL y un rol de aplicación con privilegios limitados.</li>
+            <li>Módulos independientes, entre ellos un módulo de fichajes (control horario) desarrollado desde cero.</li>
+            <li>Interfaz de página única (SPA) con JavaScript sin frameworks.</li>
+          </ul>
+          <div class="links"><a href="https://github.com/rubenalvanev/trabajoFinGrado" target="_blank" rel="noopener">Ver código</a></div>
+        </div>
+      </article>
+
+      <article class="project">
+        <div>
+          <h3>Soundboard</h3>
+          <p class="stack">Rust · Tauri 2 · React y TypeScript · CPAL · SQLite</p>
+        </div>
+        <div>
+          <p>Aplicación de escritorio que reproduce sonidos de una carpeta a través del micrófono, para que todos los oigan en Discord o en cualquier chat de voz.</p>
+          <ul>
+            <li>Salida de audio configurable y control de reproducción y volumen.</li>
+            <li>Atajos de teclado globales que funcionan con la aplicación en segundo plano.</li>
+            <li>Funciona en Windows y la versión para Linux está prevista.</li>
+          </ul>
+          <div class="links"><a href="https://github.com/rubenalvanev/soundboard" target="_blank" rel="noopener">Ver código</a></div>
+        </div>
+      </article>
+
+      <article class="project">
+        <div>
+          <h3>Tortuformas</h3>
+          <p class="stack">Godot · GDScript</p>
+        </div>
+        <div>
+          <p>Juego de plataformas con varios niveles, hecho con Godot siguiendo los tutoriales de Alva Mayo. Es una versión cerrada que no voy a ampliar.</p>
+          <figure class="media">
+            <img src="assets/tortuformas.gif" alt="Partida de Tortuformas: la tortuga salta entre plataformas" loading="lazy" onerror="this.parentElement.hidden=true">
+          </figure>
+          <div class="links"><a href="https://github.com/rubenalvanev/Tortuformas" target="_blank" rel="noopener">Ver código</a></div>
+        </div>
+      </article>
+    </section>
+
+    <section id="tecnologias">
+      <h2>Tecnologías</h2>
+      <dl class="skills">
+        <div><dt>Lenguajes</dt><dd>Java, Python, Rust, C#, Kotlin, JavaScript, HTML, CSS, XML</dd></div>
+        <div><dt>Frameworks</dt><dd>Spring (Framework, Boot, Cloud, Data), Angular</dd></div>
+        <div><dt>Bases de datos</dt><dd>PostgreSQL, MySQL, Oracle, MongoDB, ObjectDB, SQL, PL/SQL, Hibernate</dd></div>
+        <div><dt>Herramientas</dt><dd>Git, GitHub, Docker, VirtualBox, VMware</dd></div>
+        <div><dt>Sistemas y nube</dt><dd>Linux, Windows, Windows Server, AWS</dd></div>
+        <div><dt>Otros</dt><dd>Conocimientos básicos de Odoo</dd></div>
+      </dl>
+    </section>
+
+    <section id="trayectoria">
+      <h2>Trayectoria</h2>
+      <div class="timeline">
+        <div>
+          <h3>Prácticas en Tunelia Ingenieros S.L.</h3>
+          <p class="when">Enero – mayo de 2026</p>
+          <p>Aprendí la utilidad de los autómatas y realicé pequeñas reformas en el manual escrito en Markdown.</p>
+        </div>
+        <div>
+          <h3>Técnico Superior en Desarrollo de Aplicaciones Multiplataforma</h3>
+          <p class="when">IES El Cañaveral · 2024 – 2026</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="idiomas">
+      <h2>Idiomas</h2>
+      <p>Castellano: nativo. Inglés: nivel medio (B1).</p>
+    </section>
+
+    <footer>© 2026 Rubén Álvarez</footer>
+  </main>
+</div>
+</body>
+</html>
